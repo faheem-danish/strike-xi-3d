@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- STRIKE XI — Cricket Shoes: low-profile traction sole study (original artwork) -->
+  <g stroke="#81858B" stroke-width="1" opacity="0.5">
+    <path d="M12 12 h14 M12 12 v14"/>
+    <path d="M388 12 h-14 M388 12 v14"/>
+    <path d="M12 288 h14 M12 288 v-14"/>
+    <path d="M388 288 h-14 M388 288 v-14"/>
+  </g>
+
+  <!-- Upper -->
+  <g stroke="#F5F5F0" stroke-width="1.5">
+    <path d="M84 186 C84 150 96 128 118 116 C136 106 152 100 168 92 L188 78 C196 72 206 74 210 84 L216 100 C240 112 268 128 292 142 C316 156 330 170 332 186 Z"/>
+    <path d="M188 78 C196 92 208 100 222 106"/>
+  </g>
+  <!-- Lacing -->
+  <g stroke="#81858B" stroke-width="0.9" opacity="0.7">
+    <path d="M170 110 l26 10 M178 100 l26 10 M186 90 l26 10"/>
+  </g>
+  <!-- Heel counter -->
+  <path d="M292 142 C306 152 318 166 322 182" stroke="#81858B" stroke-width="0.9" opacity="0.6"/>
+
+  <!-- Midsole -->
+  <path d="M78 186 L338 186 C348 186 354 192 354 200 C354 210 346 216 334 216 L92 216 C76 216 62 210 62 200 C62 192 68 186 78 186 Z" stroke="#F5F5F0" stroke-width="1.5"/>
+  <path d="M66 200 h286" stroke="#C6FF00" stroke-width="1.2"/>
+
+  <!-- Studs -->
+  <g stroke="#F5F5F0" stroke-width="1.2">
+    <path d="M96 216 l-6 14 M140 216 l-5 14 M186 216 l-4 14 M232 216 l-4 14 M278 216 l-5 14 M322 216 l-6 14"/>
+  </g>
+  <path d="M186 216 l-4 14" stroke="#C6FF00" stroke-width="1.4"/>
+
+  <!-- Outsole tread detail -->
+  <g transform="translate(330 90)">
+    <rect x="-34" y="-26" width="68" height="52" rx="10" stroke="#F5F5F0" stroke-width="1.2"/>
+    <path d="M-20 -14 h40 M-20 -4 h40 M-20 6 h40" stroke="#81858B" stroke-width="0.9" opacity="0.7"/>
+    <path d="M-8 16 l8 8 8 -8" stroke="#C6FF00" stroke-width="1.2"/>
+  </g>
+  <text x="330" y="145" font-family="monospace" font-size="8" fill="#81858B" letter-spacing="3" text-anchor="middle">TREAD</text>
+
+  <text x="208" y="262" font-family="monospace" font-size="8" fill="#81858B" letter-spacing="3" text-anchor="middle">CREASE-LOW PROFILE</text>
+</svg>

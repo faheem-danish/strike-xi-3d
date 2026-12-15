@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" fill="none">
+  <!-- STRIKE XI — Stadium floodlight towers (original artwork) -->
+  <defs>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5F5F0" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#F5F5F0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Light beams -->
+  <path d="M280 140 L120 500 L440 500 Z" fill="url(#beam)"/>
+  <path d="M800 120 L640 500 L960 500 Z" fill="url(#beam)"/>
+  <path d="M1320 140 L1160 500 L1480 500 Z" fill="url(#beam)"/>
+
+  <!-- Tower 1 -->
+  <g stroke="#81858B" stroke-width="2" opacity="0.85">
+    <path d="M268 500 L276 160 M292 500 L284 160"/>
+    <path d="M270 440 h20 M272 380 h16 M273 320 h14 M274 260 h12 M275 200 h10"/>
+    <path d="M270 440 L290 380 M290 440 L270 380 M272 380 L288 320 M288 380 L272 320"/>
+  </g>
+  <g stroke="#F5F5F0" stroke-width="2">
+    <rect x="240" y="112" width="80" height="48" rx="6"/>
+  </g>
+  <g fill="#F5F5F0" opacity="0.9">
+    <circle cx="256" cy="128" r="4"/><circle cx="272" cy="128" r="4"/><circle cx="288" cy="128" r="4"/><circle cx="304" cy="128" r="4"/>
+    <circle cx="256" cy="144" r="4"/><circle cx="272" cy="144" r="4"/><circle cx="288" cy="144" r="4"/><circle cx="304" cy="144" r="4"/>
+  </g>
+
+  <!-- Tower 2 (lime accent rig) -->
+  <g stroke="#81858B" stroke-width="2" opacity="0.85">
+    <path d="M788 500 L796 140 M812 500 L804 140"/>
+    <path d="M790 430 h20 M792 360 h16 M794 290 h12 M796 220 h8"/>
+    <path d="M790 430 L810 360 M810 430 L790 360 M792 360 L808 290 M808 360 L792 290"/>
+  </g>
+  <g stroke="#F5F5F0" stroke-width="2">
+    <rect x="760" y="92" width="80" height="48" rx="6"/>
+  </g>
+  <g fill="#C6FF00">
+    <circle cx="776" cy="108" r="4"/><circle cx="792" cy="108" r="4"/><circle cx="808" cy="108" r="4"/><circle cx="824" cy="108" r="4"/>
+    <circle cx="776" cy="124" r="4"/><circle cx="792" cy="124" r="4"/><circle cx="808" cy="124" r="4"/><circle cx="824" cy="124" r="4"/>
+  </g>
+
+  <!-- Tower 3 -->
+  <g stroke="#81858B" stroke-width="2" opacity="0.85">
+    <path d="M1308 500 L1316 160 M1332 500 L1324 160"/>
+    <path d="M1310 440 h20 M1312 380 h16 M1313 320 h14 M1314 260 h12 M1315 200 h10"/>
+    <path d="M1310 440 L1330 380 M1330 440 L1310 380 M1312 380 L1328 320 M1328 380 L1312 320"/>
+  </g>
+  <g stroke="#F5F5F0" stroke-width="2">
+    <rect x="1280" y="112" width="80" height="48" rx="6"/>
+  </g>
+  <g fill="#F5F5F0" opacity="0.9">
+    <circle cx="1296" cy="128" r="4"/><circle cx="1312" cy="128" r="4"/><circle cx="1328" cy="128" r="4"/><circle cx="1344" cy="128" r="4"/>
+    <circle cx="1296" cy="144" r="4"/><circle cx="1312" cy="144" r="4"/><circle cx="1328" cy="144" r="4"/><circle cx="1344" cy="144" r="4"/>
+  </g>
+
+  <!-- Guy wires -->
+  <g stroke="#81858B" stroke-width="1" opacity="0.35">
+    <path d="M240 130 L120 500 M320 130 L440 500"/>
+    <path d="M760 110 L640 500 M840 110 L960 500"/>
+    <path d="M1280 130 L1160 500 M1360 130 L1480 500"/>
+  </g>
+</svg>

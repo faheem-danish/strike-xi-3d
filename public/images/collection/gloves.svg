@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- STRIKE XI — Batting Gloves: knuckle-line padding study (original artwork) -->
+  <g stroke="#81858B" stroke-width="1" opacity="0.5">
+    <path d="M12 12 h14 M12 12 v14"/>
+    <path d="M388 12 h-14 M388 12 v14"/>
+    <path d="M12 288 h14 M12 288 v-14"/>
+    <path d="M388 288 h-14 M388 288 v-14"/>
+  </g>
+
+  <!-- Fingers: segmented columns -->
+  <g stroke="#F5F5F0" stroke-width="1.5">
+    <rect x="140" y="52" width="24" height="42" rx="8"/>
+    <rect x="170" y="46" width="24" height="48" rx="8"/>
+    <rect x="200" y="52" width="24" height="42" rx="8"/>
+  </g>
+  <g stroke="#81858B" stroke-width="0.8" opacity="0.6">
+    <path d="M140 72 h24 M140 84 h24"/>
+    <path d="M170 68 h24 M170 82 h24"/>
+    <path d="M200 72 h24 M200 84 h24"/>
+  </g>
+
+  <!-- Knuckle pads -->
+  <rect x="136" y="88" width="32" height="14" rx="6" stroke="#C6FF00" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <rect x="166" y="88" width="32" height="14" rx="6" stroke="#F5F5F0" stroke-width="1"/>
+  <rect x="196" y="88" width="32" height="14" rx="6" stroke="#F5F5F0" stroke-width="1"/>
+
+  <!-- Palm + thumb -->
+  <g stroke="#F5F5F0" stroke-width="1.5">
+    <path d="M132 100 C132 92 140 88 150 88 L232 88 C246 88 254 96 254 108 L254 196 C254 212 242 222 226 222 L152 222 C140 222 132 212 132 200 Z"/>
+    <path d="M132 128 C118 126 108 132 106 142 C104 152 110 160 120 162 L132 158"/>
+  </g>
+
+  <!-- Cuff + strap -->
+  <rect x="124" y="206" width="138" height="26" rx="4" stroke="#F5F5F0" stroke-width="1.5"/>
+  <g stroke="#81858B" stroke-width="0.9" opacity="0.7">
+    <path d="M124 219 h138"/>
+    <path d="M148 206 v26 M216 206 v26"/>
+  </g>
+  <rect x="182" y="214" width="10" height="10" stroke="#C6FF00" stroke-width="1.2"/>
+
+  <!-- Padding layer detail -->
+  <g transform="translate(320 150)">
+    <path d="M-34 -30 h68 v10 h-68 Z" stroke="#F5F5F0" stroke-width="1"/>
+    <path d="M-34 -16 h68 v10 h-68 Z" stroke="#81858B" stroke-width="1"/>
+    <path d="M-34 -2 h68 v10 h-68 Z" stroke="#81858B" stroke-width="1" stroke-dasharray="3 3"/>
+    <path d="M0 -40 v60" stroke="#81858B" stroke-width="0.7" stroke-dasharray="2 5" opacity="0.4"/>
+  </g>
+  <text x="320" y="215" font-family="monospace" font-size="8" fill="#81858B" letter-spacing="3" text-anchor="middle">LAYUP</text>
+
+  <text x="190" y="262" font-family="monospace" font-size="8" fill="#81858B" letter-spacing="3" text-anchor="middle">BACK-OF-HAND</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- STRIKE XI — Cricket Bats: front + profile technical study (original artwork) -->
+  <g stroke="#81858B" stroke-width="1" opacity="0.5">
+    <path d="M12 12 h14 M12 12 v14"/>
+    <path d="M388 12 h-14 M388 12 v14"/>
+    <path d="M12 288 h14 M12 288 v-14"/>
+    <path d="M388 288 h-14 M388 288 v-14"/>
+  </g>
+
+  <!-- Front view -->
+  <g stroke="#F5F5F0" stroke-width="1.5">
+    <path d="M136 104 L164 104 C176 106 184 112 184 122 L184 250 C184 263 176 272 150 272 C124 272 116 263 116 250 L116 122 C116 112 124 106 136 104 Z"/>
+    <path d="M142 104 L158 104 L158 26 C158 21 155 18 150 18 C145 18 142 21 142 26 Z"/>
+    <rect x="136" y="96" width="28" height="8"/>
+  </g>
+  <g stroke="#F5F5F0" stroke-width="0.8" opacity="0.45">
+    <path d="M143 30 h14 M143 36 h14 M143 42 h14 M143 48 h14 M143 54 h14 M143 60 h14 M143 66 h14 M143 72 h14 M143 78 h14 M143 84 h14 M143 90 h14"/>
+  </g>
+  <!-- Sweet spot -->
+  <ellipse cx="150" cy="230" rx="28" ry="20" stroke="#C6FF00" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <g stroke="#C6FF00" stroke-width="1">
+    <path d="M144 230 h12 M150 224 v12"/>
+  </g>
+
+  <!-- Profile view -->
+  <g stroke="#F5F5F0" stroke-width="1.5">
+    <path d="M264 104 L296 104 C308 108 312 118 312 130 L312 250 C312 263 304 271 288 272 L264 272 Z"/>
+    <path d="M272 104 L284 104 L284 26 C284 21 281 18 278 18 C275 18 272 21 272 26 Z"/>
+  </g>
+  <path d="M264 106 C282 112 296 124 300 142 L300 250" stroke="#81858B" stroke-width="1" stroke-dasharray="3 4"/>
+
+  <!-- Dimension: overall length -->
+  <g stroke="#81858B" stroke-width="1">
+    <path d="M88 18 v254"/>
+    <path d="M82 18 h12 M82 272 h12"/>
+    <path d="M84 24 l4 -6 4 6 M84 266 l4 6 4 -6"/>
+  </g>
+  <text x="78" y="145" font-family="monospace" font-size="9" fill="#81858B" letter-spacing="2" transform="rotate(-90 78 145)">840 MM</text>
+
+  <!-- Construction lines -->
+  <g stroke="#81858B" stroke-width="0.7" stroke-dasharray="2 5" opacity="0.4">
+    <path d="M100 104 h220"/>
+    <path d="M100 272 h220"/>
+  </g>
+
+  <text x="150" y="292" font-family="monospace" font-size="8" fill="#81858B" letter-spacing="3" text-anchor="middle">FRONT</text>
+  <text x="288" y="292" font-family="monospace" font-size="8" fill="#81858B" letter-spacing="3" text-anchor="middle">PROFILE</text>
+</svg>
